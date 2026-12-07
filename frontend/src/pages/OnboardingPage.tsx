@@ -222,8 +222,9 @@ export function OnboardingPage({ initialProfile, onComplete }: {
                   { label: 'Internships / experience', key: 'internships', placeholder: 'Role at Company' },
                 ].map(({ label, key, placeholder }) => (
                   <div key={key}>
-                    <label className="block text-[11px] font-medium text-[#374151] mb-1">{label}</label>
+                    <label htmlFor={`onboarding-${key}`} className="block text-[11px] font-medium text-[#374151] mb-1">{label}</label>
                     <input
+                      id={`onboarding-${key}`}
                       className={inputClass}
                       value={(form as any)[key]}
                       onChange={e => setForm({ ...form, [key]: e.target.value })}
@@ -232,8 +233,9 @@ export function OnboardingPage({ initialProfile, onComplete }: {
                   </div>
                 ))}
                 <div className="md:col-span-2">
-                  <label className="block text-[11px] font-medium text-[#374151] mb-1">Skills extracted</label>
+                  <label htmlFor="onboarding-technical-skills" className="block text-[11px] font-medium text-[#374151] mb-1">Skills extracted</label>
                   <input
+                    id="onboarding-technical-skills"
                     className={inputClass}
                     value={form.technicalSkills}
                     onChange={e => setForm({ ...form, technicalSkills: e.target.value })}
@@ -263,8 +265,8 @@ export function OnboardingPage({ initialProfile, onComplete }: {
 
               {/* Interests */}
               <div className="mb-5">
-                <label className="block text-[11px] font-semibold text-[#374151] mb-2">Professional interests</label>
-                <div className="flex flex-wrap gap-1.5">
+                <p id="professional-interests-label" className="block text-[11px] font-semibold text-[#374151] mb-2">Professional interests</p>
+                <div role="group" aria-labelledby="professional-interests-label" className="flex flex-wrap gap-1.5">
                   {INTERESTS.map(opt => {
                     const active = (form.professionalInterests || '').includes(opt)
                     return (
@@ -280,8 +282,8 @@ export function OnboardingPage({ initialProfile, onComplete }: {
 
               {/* Career */}
               <div className="mb-5">
-                <label className="block text-[11px] font-semibold text-[#374151] mb-2">Career direction</label>
-                <div className="flex flex-wrap gap-1.5">
+                <p id="career-direction-label" className="block text-[11px] font-semibold text-[#374151] mb-2">Career direction</p>
+                <div role="group" aria-labelledby="career-direction-label" className="flex flex-wrap gap-1.5">
                   {CAREERS.map(opt => {
                     const active = (form.careerPreferences || '').includes(opt)
                     return (
@@ -298,8 +300,8 @@ export function OnboardingPage({ initialProfile, onComplete }: {
               {/* Stage + Reach */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
                 <div>
-                  <label className="block text-[11px] font-semibold text-[#374151] mb-2">Startup stage</label>
-                  <div className="flex flex-wrap gap-1.5">
+                  <p id="startup-stage-label" className="block text-[11px] font-semibold text-[#374151] mb-2">Startup stage</p>
+                  <div role="group" aria-labelledby="startup-stage-label" className="flex flex-wrap gap-1.5">
                     {STAGES_PREF.map(opt => {
                       const active = (form.startupPreferences || '').includes(opt)
                       return (
@@ -313,8 +315,8 @@ export function OnboardingPage({ initialProfile, onComplete }: {
                   </div>
                 </div>
                 <div>
-                  <label className="block text-[11px] font-semibold text-[#374151] mb-2">Who to reach</label>
-                  <div className="flex flex-wrap gap-1.5">
+                  <p id="who-to-reach-label" className="block text-[11px] font-semibold text-[#374151] mb-2">Who to reach</p>
+                  <div role="group" aria-labelledby="who-to-reach-label" className="flex flex-wrap gap-1.5">
                     {REACH.map(opt => {
                       const active = (form.outreachPreferences || '').includes(opt)
                       return (
@@ -332,14 +334,14 @@ export function OnboardingPage({ initialProfile, onComplete }: {
               {/* Open questions */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
                 <div>
-                  <label className="block text-[11px] font-medium text-[#374151] mb-1">What startup would you love to work at?</label>
-                  <textarea className={inputClass} rows={3}
+                  <label htmlFor="dream-startup-answer" className="block text-[11px] font-medium text-[#374151] mb-1">What startup would you love to work at?</label>
+                  <textarea id="dream-startup-answer" className={inputClass} rows={3}
                     value={form.dreamStartupAnswer}
                     onChange={e => setForm({ ...form, dreamStartupAnswer: e.target.value })} />
                 </div>
                 <div>
-                  <label className="block text-[11px] font-medium text-[#374151] mb-1">What engineering problems interest you?</label>
-                  <textarea className={inputClass} rows={3}
+                  <label htmlFor="engineering-problems-answer" className="block text-[11px] font-medium text-[#374151] mb-1">What engineering problems interest you?</label>
+                  <textarea id="engineering-problems-answer" className={inputClass} rows={3}
                     value={form.engineeringProblemsAnswer}
                     onChange={e => setForm({ ...form, engineeringProblemsAnswer: e.target.value })} />
                 </div>
