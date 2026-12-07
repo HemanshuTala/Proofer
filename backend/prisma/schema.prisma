@@ -1,0 +1,307 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                  String         @id @default(cuid())
+  name                String
+  email               String         @unique
+  password            String
+  role                String         @default("USER")
+  onboardingCompleted Boolean        @default(false)
+  createdAt           DateTime       @default(now())
+  updatedAt           DateTime       @updatedAt
+  profile             UserProfile?
+  resumes             Resume[]
+  matches             Match[]
+  saved               SavedFounder[]
+  drafts              EmailDraft[]
+  outreach            Outreach[]
+  followUps           FollowUp[]
+  meetings            Meeting[]
+  testEmailLogs       TestEmailLog[]
+}
+
+model UserProfile {
+  id                        String   @id @default(cuid())
+  userId                    String   @unique
+  user                      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  fullName                  String?
+  email                     String?
+  phone                     String?
+  location                  String?
+  linkedinUrl               String?
+  githubUrl                 String?
+  portfolioUrl              String?
+  university                String?
+  degree                    String?
+  graduationYear            Int?
+  previousEducation         String?
+  academicActivities        String?
+  companies                 String?
+  positions                 String?
+  experienceDuration        String?
+  responsibilities          String?
+  achievements              String?
+  internships               String?
+  languages                 String?
+  frameworks                String?
+  backendTech               String?
+  frontendTech              String?
+  databases                 String?
+  cloudTech                 String?
+  aiTools                   String?
+  technicalSkills           String?
+  projectsJson              String?
+  professionalInterests     String?
+  careerPreferences         String?
+  startupPreferences        String?
+  outreachPreferences       String?
+  preferredLocations        String?
+  dreamStartupAnswer        String?
+  engineeringProblemsAnswer String?
+  networkingGoalAnswer      String?
+  valuePropositionAnswer    String?
+  resumeText                String?
+  summary                   String?
+  updatedAt                 DateTime @updatedAt
+}
+
+model Resume {
+  id            String   @id @default(cuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  fileName      String
+  fileSize      Int
+  mimeType      String
+  rawText       String
+  extractedJson String
+  confirmed     Boolean  @default(false)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@index([userId])
+}
+
+model Startup {
+  id                 String    @id @default(cuid())
+  name               String    @unique
+  website            String?
+  description        String
+  industry           String
+  headquarters       String?
+  foundedYear        Int?
+  stage              String?
+  companySize        String?
+  careersPage        String?
+  linkedinUrl        String?
+  productInfo        String?
+  technologyFocus    String?
+  sourceUrlsJson     String?
+  verificationStatus String    @default("Verified")
+  lastVerifiedAt     DateTime  @default(now())
+  createdAt          DateTime  @default(now())
+  founders           Founder[]
+
+  @@index([industry])
+  @@index([stage])
+}
+
+model Founder {
+  id                 String          @id @default(cuid())
+  startupId          String
+  startup            Startup         @relation(fields: [startupId], references: [id], onDelete: Cascade)
+  name               String
+  designation        String?
+  background         String?
+  previousExperience String?
+  education          String?
+  linkedinUrl        String?
+  biography          String?
+  imageUrl           String?
+  sourceUrlsJson     String?
+  verificationStatus String          @default("Verified")
+  lastVerifiedAt     DateTime        @default(now())
+  createdAt          DateTime        @default(now())
+  sources            FounderSource[]
+  emails             FounderEmail[]
+  matches            Match[]
+  savedBy            SavedFounder[]
+  drafts             EmailDraft[]
+  outreach           Outreach[]
+  followUps          FollowUp[]
+  meetings           Meeting[]
+
+  @@unique([startupId, name])
+  @@index([startupId])
+}
+
+model FounderSource {
+  id         String   @id @default(cuid())
+  founderId  String
+  founder    Founder  @relation(fields: [founderId], references: [id], onDelete: Cascade)
+  label      String
+  url        String
+  sourceType String
+  verifiedAt DateTime @default(now())
+
+  @@index([founderId])
+}
+
+model FounderEmail {
+  id                 String    @id @default(cuid())
+  founderId          String
+  founder            Founder   @relation(fields: [founderId], references: [id], onDelete: Cascade)
+  email              String?
+  sourceUrl          String?
+  discoveryMethod    String?
+  verificationMethod String?
+  verifiedAt         DateTime?
+  confidence         String    @default("Unknown")
+  status             String    @default("Unknown")
+  createdAt          DateTime  @default(now())
+
+  @@index([founderId])
+}
+
+model Match {
+  id                       String   @id @default(cuid())
+  userId                   String
+  user                     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  founderId                String
+  founder                  Founder  @relation(fields: [founderId], references: [id], onDelete: Cascade)
+  score                    Int
+  rank                     Int      @default(0)
+  breakdownJson            String
+  strongestConnectionsJson String
+  evidenceJson             String
+  missingInfoJson          String
+  explanation              String
+  createdAt                DateTime @default(now())
+  updatedAt                DateTime @updatedAt
+
+  @@unique([userId, founderId])
+  @@index([userId, score])
+  @@index([userId, rank])
+}
+
+model SavedFounder {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  founderId String
+  founder   Founder  @relation(fields: [founderId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([userId, founderId])
+}
+
+model EmailDraft {
+  id                String   @id @default(cuid())
+  userId            String
+  user              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  founderId         String
+  founder           Founder  @relation(fields: [founderId], references: [id], onDelete: Cascade)
+  subject           String
+  body              String
+  tone              String   @default("Professional")
+  status            String   @default("Draft")
+  generationStatus  String   @default("Completed")
+  factsUsedJson     String?
+  additionalContext String?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  @@index([userId, updatedAt])
+  @@index([userId, founderId])
+}
+
+model Outreach {
+  id              String             @id @default(cuid())
+  userId          String
+  user            User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  founderId       String
+  founder         Founder            @relation(fields: [founderId], references: [id], onDelete: Cascade)
+  draftId         String?
+  status          String             @default("Not contacted")
+  notes           String?
+  followUpDate    DateTime?
+  lastContactedAt DateTime?
+  createdAt       DateTime           @default(now())
+  updatedAt       DateTime           @updatedAt
+  activities      OutreachActivity[]
+  followUps       FollowUp[]
+
+  @@unique([userId, founderId])
+  @@index([userId, status])
+}
+
+model OutreachActivity {
+  id          String   @id @default(cuid())
+  outreachId  String
+  outreach    Outreach @relation(fields: [outreachId], references: [id], onDelete: Cascade)
+  action      String
+  details     String?
+  isSimulated Boolean  @default(false)
+  createdAt   DateTime @default(now())
+
+  @@index([outreachId])
+}
+
+model FollowUp {
+  id               String   @id @default(cuid())
+  userId           String
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  outreachId       String
+  outreach         Outreach @relation(fields: [outreachId], references: [id], onDelete: Cascade)
+  founderId        String
+  founder          Founder  @relation(fields: [founderId], references: [id], onDelete: Cascade)
+  cadenceDay       Int
+  dueDate          DateTime
+  suggestedSubject String
+  suggestedBody    String
+  status           String   @default("Pending")
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@index([userId, status])
+}
+
+model Meeting {
+  id               String   @id @default(cuid())
+  userId           String
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  founderId        String
+  founder          Founder  @relation(fields: [founderId], references: [id], onDelete: Cascade)
+  title            String
+  scheduledAt      DateTime
+  status           String   @default("Scheduled")
+  preparationNotes String?
+  meetingNotes     String?
+  followUpNotes    String?
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@index([userId, scheduledAt])
+}
+
+model TestEmailLog {
+  id             String   @id @default(cuid())
+  userId         String
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  draftId        String?
+  recipientEmail String
+  subject        String
+  body           String
+  mode           String
+  status         String
+  message        String?
+  createdAt      DateTime @default(now())
+
+  @@index([userId, createdAt])
+}

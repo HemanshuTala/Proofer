@@ -1,0 +1,674 @@
+[
+  {
+    "name": "Razorpay",
+    "website": "https://razorpay.com",
+    "description": "Full-stack payments and banking infrastructure for Indian businesses, supporting online checkout, payment links, subscriptions, and RazorpayX business banking.",
+    "industry": "Fintech",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2014,
+    "stage": "Late Stage / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://razorpay.com/jobs/",
+    "linkedinUrl": "https://www.linkedin.com/company/razorpay/",
+    "productInfo": "Payment Gateway, RazorpayX, Payroll, POS, Route, Magic Checkout",
+    "technologyFocus": "Distributed payments, APIs, Go, Java, Python, React, AWS, Kubernetes, high-throughput financial ledger systems",
+    "sourceUrls": [
+      { "label": "Official Website", "url": "https://razorpay.com/about/" },
+      { "label": "LinkedIn Company", "url": "https://www.linkedin.com/company/razorpay/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Postman",
+    "website": "https://www.postman.com",
+    "description": "Collaborative API platform used by developers and enterprises globally to design, build, test, mock, and document APIs.",
+    "industry": "Developer tools",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2014,
+    "stage": "Series D / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://www.postman.com/company/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/postman-platform/",
+    "productInfo": "Postman API Client, API Network, Postbot, Flows, Mock Servers, Monitors",
+    "technologyFocus": "JavaScript, TypeScript, Node.js, Electron, React, GraphQL, OpenAPI, cloud sync, developer productivity",
+    "sourceUrls": [
+      { "label": "About Postman", "url": "https://www.postman.com/company/about-postman/" },
+      { "label": "Careers", "url": "https://www.postman.com/company/careers/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "BrowserStack",
+    "website": "https://www.browserstack.com",
+    "description": "Cloud web and mobile testing platform providing instant access to real browsers and mobile devices for automated and manual QA.",
+    "industry": "Developer tools",
+    "headquarters": "Mumbai",
+    "foundedYear": 2011,
+    "stage": "Series B / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://www.browserstack.com/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/browserstack/",
+    "productInfo": "Live, Automate, App Live, App Automate, Percy Visual Testing, Test Management",
+    "technologyFocus": "Cloud device virtualization, Selenium, Playwright, Ruby, Go, Node.js, React, distributed browser grids",
+    "sourceUrls": [
+      { "label": "About BrowserStack", "url": "https://www.browserstack.com/company" },
+      { "label": "Careers", "url": "https://www.browserstack.com/careers" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Freshworks",
+    "website": "https://www.freshworks.com",
+    "description": "Enterprise SaaS provider offering cloud customer support, IT service management, and CRM software.",
+    "industry": "SaaS",
+    "headquarters": "Chennai",
+    "foundedYear": 2010,
+    "stage": "Public (NASDAQ: FRSH)",
+    "companySize": "5000+",
+    "careersPage": "https://www.freshworks.com/company/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/freshworks-inc/",
+    "productInfo": "Freshdesk, Freshservice, Freshsales, Freddy AI",
+    "technologyFocus": "Ruby on Rails, Java, React, Ember, AWS, multi-tenant SaaS, AI copilots for support workflows",
+    "sourceUrls": [
+      { "label": "About Freshworks", "url": "https://www.freshworks.com/company/about/" },
+      { "label": "Careers", "url": "https://www.freshworks.com/company/careers/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Zoho",
+    "website": "https://www.zoho.com",
+    "description": "Bootstrapped enterprise software suite building 55+ cloud applications for CRM, finance, mail, workplace collaboration, and developer operations.",
+    "industry": "SaaS",
+    "headquarters": "Chennai",
+    "foundedYear": 1996,
+    "stage": "Bootstrapped / Private",
+    "companySize": "10000+",
+    "careersPage": "https://www.zoho.com/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/zoho/",
+    "productInfo": "Zoho CRM, Zoho Books, Zoho Mail, Zoho Creator, Zoho Desk, ManageEngine",
+    "technologyFocus": "Java, C++, proprietary cloud infrastructure, Zia AI, full-stack web apps, custom data centers",
+    "sourceUrls": [
+      { "label": "About Zoho", "url": "https://www.zoho.com/aboutus.html" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Juspay",
+    "website": "https://juspay.in",
+    "description": "Payments orchestration and UPI infrastructure platform powering mobile checkout and high-scale payment routing for merchants and banks.",
+    "industry": "Fintech",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2012,
+    "stage": "Series C",
+    "companySize": "500-1000",
+    "careersPage": "https://juspay.in/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/juspay/",
+    "productInfo": "HyperCheckout, Express Checkout, UPI Switch, Hyperswitch (open-source)",
+    "technologyFocus": "Functional programming, Haskell, PureScript, Rust, React Native, Kubernetes, low-latency payment systems",
+    "sourceUrls": [
+      { "label": "Juspay Official", "url": "https://juspay.in/about" },
+      { "label": "Hyperswitch GitHub", "url": "https://github.com/juspay/hyperswitch" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Sarvam AI",
+    "website": "https://www.sarvam.ai",
+    "description": "Full-stack generative AI startup building sovereign foundation models, voice AI agents, and Indic language infrastructure for India.",
+    "industry": "AI",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2023,
+    "stage": "Series A",
+    "companySize": "51-200",
+    "careersPage": "https://www.sarvam.ai/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/sarvam-ai/",
+    "productInfo": "Sarvam 2B, Bulbul TTS, Saaras STT, Sarvam Agents, Indic LLM APIs",
+    "technologyFocus": "PyTorch, Python, LLM pretraining, speech-to-text, text-to-speech, distributed GPU training, voice AI",
+    "sourceUrls": [
+      { "label": "Sarvam AI Website", "url": "https://www.sarvam.ai/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Meesho",
+    "website": "https://www.meesho.com",
+    "description": "Value e-commerce marketplace connecting small businesses and unbranded sellers with price-conscious consumers across tier-2+ India.",
+    "industry": "Consumer technology",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2015,
+    "stage": "Late Stage / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://www.meesho.io/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/meesho/",
+    "productInfo": "Meesho Marketplace, Valmo Logistics",
+    "technologyFocus": "Java, Go, Python, React, Android, Kafka, Kubernetes, recommendation ML, search ranking",
+    "sourceUrls": [
+      { "label": "Meesho Tech Blog", "url": "https://www.meesho.io/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "CRED",
+    "website": "https://cred.club",
+    "description": "Members-only financial services and credit card bill payment platform for high-trust Indian consumers.",
+    "industry": "Fintech",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2018,
+    "stage": "Late Stage / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://careers.cred.club/",
+    "linkedinUrl": "https://www.linkedin.com/company/credapp/",
+    "productInfo": "CRED Pay, CRED Mint, CRED Cash, CRED Garage, CRED UPI",
+    "technologyFocus": "Java, Go, Python, React Native, Swift, Kotlin, AWS, microservices, design systems",
+    "sourceUrls": [
+      { "label": "CRED Official", "url": "https://cred.club/" },
+      { "label": "CRED Careers", "url": "https://careers.cred.club/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Groww",
+    "website": "https://groww.in",
+    "description": "Digital investment platform enabling Indian retail investors to invest in mutual funds, stocks, ETFs, and derivatives.",
+    "industry": "Fintech",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2016,
+    "stage": "Late Stage / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://groww.in/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/groww.in/",
+    "productInfo": "Groww Stocks, Mutual Funds, F&O, Groww Pay",
+    "technologyFocus": "Java, Spring Boot, React, React Native, Kafka, PostgreSQL, low-latency order execution",
+    "sourceUrls": [
+      { "label": "About Groww", "url": "https://groww.in/about-us" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Chargebee",
+    "website": "https://www.chargebee.com",
+    "description": "Subscription billing, revenue recognition, and retention management SaaS platform for recurring-revenue businesses.",
+    "industry": "SaaS",
+    "headquarters": "Chennai",
+    "foundedYear": 2011,
+    "stage": "Series H / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://www.chargebee.com/company/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/chargebee/",
+    "productInfo": "Chargebee Billing, RevenueStory, Retention, Receivables",
+    "technologyFocus": "Java, React, TypeScript, AWS, MySQL, event-driven billing pipelines",
+    "sourceUrls": [
+      { "label": "About Chargebee", "url": "https://www.chargebee.com/company/about/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Hasura",
+    "website": "https://hasura.io",
+    "description": "Open-source GraphQL and data access layer that turns databases and APIs into unified, real-time GraphQL and REST endpoints.",
+    "industry": "Developer tools",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2017,
+    "stage": "Series C",
+    "companySize": "201-500",
+    "careersPage": "https://hasura.io/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/hasura/",
+    "productInfo": "Hasura GraphQL Engine, Hasura DDN, PromptQL",
+    "technologyFocus": "Haskell, Rust, Go, TypeScript, GraphQL, PostgreSQL, Kubernetes, distributed query federation",
+    "sourceUrls": [
+      { "label": "Hasura About", "url": "https://hasura.io/about/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Fynd",
+    "website": "https://www.fynd.com",
+    "description": "Omnichannel retail commerce platform and AI tools suite helping brands manage inventory, storefronts, and logistics.",
+    "industry": "Enterprise software",
+    "headquarters": "Mumbai",
+    "foundedYear": 2012,
+    "stage": "Acquired (Reliance Retail)",
+    "companySize": "500-1000",
+    "careersPage": "https://www.fynd.com/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/fynd-shopsense/",
+    "productInfo": "Fynd Platform, Boltic, PixelBin, Copilot.live",
+    "technologyFocus": "Python, Node.js, Vue, React, MongoDB, Kubernetes, computer vision, workflow automation",
+    "sourceUrls": [
+      { "label": "Fynd Official", "url": "https://www.fynd.com/about" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Krutrim",
+    "website": "https://www.olakrutrim.com",
+    "description": "AI computing company building multilingual foundation models, AI cloud infrastructure, and developer APIs tailored for India.",
+    "industry": "AI",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2023,
+    "stage": "Series A / Unicorn",
+    "companySize": "201-500",
+    "careersPage": "https://www.olakrutrim.com/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/olakrutrim/",
+    "productInfo": "Krutrim LLM, Krutrim Cloud, Krutrim Assistant, Kruti",
+    "technologyFocus": "Python, PyTorch, CUDA, distributed AI inference, cloud GPU orchestration, Indic NLP",
+    "sourceUrls": [
+      { "label": "Krutrim Official", "url": "https://www.olakrutrim.com/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Zepto",
+    "website": "https://www.zeptonow.com",
+    "description": "10-minute quick-commerce delivery network operating dark stores across major Indian metropolitan cities.",
+    "industry": "Consumer technology",
+    "headquarters": "Mumbai",
+    "foundedYear": 2021,
+    "stage": "Late Stage / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://www.zeptonow.com/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/zeptonow/",
+    "productInfo": "Zepto App, Zepto Pass, Zepto Cafe",
+    "technologyFocus": "Go, Java, Python, React Native, PostgreSQL, Redis, real-time rider dispatch and inventory routing",
+    "sourceUrls": [
+      { "label": "Zepto Official", "url": "https://www.zeptonow.com/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Zerodha",
+    "website": "https://zerodha.com",
+    "description": "Bootstrapped discount stock brokerage and financial technology company serving millions of Indian retail investors.",
+    "industry": "Fintech",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2010,
+    "stage": "Bootstrapped / Private",
+    "companySize": "1000-5000",
+    "careersPage": "https://zerodha.com/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/zerodha/",
+    "productInfo": "Kite, Coin, Console, Varsity, Rainmatter",
+    "technologyFocus": "Go, Python, Vue.js, PostgreSQL, ClickHouse, Redis, FOSS-first engineering culture",
+    "sourceUrls": [
+      { "label": "Zerodha Tech Blog", "url": "https://zerodha.tech/" },
+      { "label": "Zerodha About", "url": "https://zerodha.com/about/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Darwinbox",
+    "website": "https://darwinbox.com",
+    "description": "Cloud human capital management (HCM) SaaS platform covering recruitment, core HR, payroll, and talent analytics.",
+    "industry": "Enterprise software",
+    "headquarters": "Hyderabad",
+    "foundedYear": 2015,
+    "stage": "Series D / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://darwinbox.com/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/darwinbox/",
+    "productInfo": "Darwinbox Core HR, Payroll, Talent Management, Darwinbox Sense AI",
+    "technologyFocus": "Node.js, PHP, Angular, React, Python, MongoDB, AWS, enterprise workflow engines",
+    "sourceUrls": [
+      { "label": "Darwinbox About", "url": "https://darwinbox.com/about-us" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Whatfix",
+    "website": "https://whatfix.com",
+    "description": "Digital adoption platform (DAP) providing in-app guidance, onboarding flows, and product analytics for enterprise software.",
+    "industry": "SaaS",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2014,
+    "stage": "Series E / Unicorn",
+    "companySize": "500-1000",
+    "careersPage": "https://whatfix.com/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/whatfix/",
+    "productInfo": "Whatfix DAP, Mirror, Product Analytics",
+    "technologyFocus": "JavaScript, TypeScript, React, Java, browser extensions, DOM instrumentation, analytics",
+    "sourceUrls": [
+      { "label": "Whatfix About", "url": "https://whatfix.com/about-us/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Druva",
+    "website": "https://www.druva.com",
+    "description": "Cloud-native data security and SaaS backup platform built on AWS for enterprise data protection and ransomware recovery.",
+    "industry": "Enterprise software",
+    "headquarters": "Pune",
+    "foundedYear": 2008,
+    "stage": "Late Stage / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://www.druva.com/about/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/druva/",
+    "productInfo": "Druva Data Security Cloud, Cyber Resilience, Backup & Recovery",
+    "technologyFocus": "Python, Go, C++, React, AWS S3, DynamoDB, cloud-native deduplication and encryption",
+    "sourceUrls": [
+      { "label": "Druva About", "url": "https://www.druva.com/about/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Observe.AI",
+    "website": "https://www.observe.ai",
+    "description": "Conversation intelligence and AI agent platform for enterprise contact centers, offering real-time coaching and QA automation.",
+    "industry": "AI",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2017,
+    "stage": "Series C",
+    "companySize": "201-500",
+    "careersPage": "https://www.observe.ai/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/observe-ai/",
+    "productInfo": "Observe.AI VoiceAI, Auto QA, Real-Time Assist, Post-Interaction Analytics",
+    "technologyFocus": "Python, PyTorch, ASR/NLP, LLMs, Node.js, React, Kafka, AWS",
+    "sourceUrls": [
+      { "label": "Observe.AI About", "url": "https://www.observe.ai/about" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "GreyOrange",
+    "website": "https://www.greyorange.com",
+    "description": "AI-driven fulfillment orchestration software and autonomous mobile robotics platform for global warehouses.",
+    "industry": "Logistics",
+    "headquarters": "Gurugram",
+    "foundedYear": 2011,
+    "stage": "Series C / Growth",
+    "companySize": "500-1000",
+    "careersPage": "https://www.greyorange.com/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/greyorange/",
+    "productInfo": "GreyMatter Fulfillment OS, Ranger Autonomous Mobile Robots",
+    "technologyFocus": "C++, Python, ROS, embedded systems, Go, React, multi-agent fleet optimization",
+    "sourceUrls": [
+      { "label": "GreyOrange About", "url": "https://www.greyorange.com/about-us/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Shiprocket",
+    "website": "https://www.shiprocket.in",
+    "description": "E-commerce enablement and shipping aggregation platform connecting D2C brands with courier partners and fulfillment centers.",
+    "industry": "Logistics",
+    "headquarters": "Gurugram",
+    "foundedYear": 2017,
+    "stage": "Series E / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://www.shiprocket.in/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/shiprocket/",
+    "productInfo": "Shiprocket Shipping, Shiprocket Fulfillment, Shiprocket Checkout, CargoX",
+    "technologyFocus": "PHP, Go, Node.js, Python, React, MySQL, AWS, courier allocation ML models",
+    "sourceUrls": [
+      { "label": "Shiprocket About", "url": "https://www.shiprocket.in/about-us/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "ElasticRun",
+    "website": "https://www.elasticrun.in",
+    "description": "B2B e-commerce and rural logistics platform enabling FMCG brands to reach kirana stores across semi-urban and rural India.",
+    "industry": "Logistics",
+    "headquarters": "Pune",
+    "foundedYear": 2016,
+    "stage": "Series E / Unicorn",
+    "companySize": "500-1000",
+    "careersPage": "https://www.elasticrun.in/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/elasticrun/",
+    "productInfo": "ElasticRun Rural Commerce & Variable-Capacity Logistics Network",
+    "technologyFocus": "Java, Python, Android, AWS, route optimization, demand forecasting",
+    "sourceUrls": [
+      { "label": "ElasticRun Official", "url": "https://www.elasticrun.in/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Moglix",
+    "website": "https://www.moglix.com",
+    "description": "B2B industrial procurement and supply chain technology platform serving manufacturing and infrastructure enterprises.",
+    "industry": "Enterprise software",
+    "headquarters": "Gurugram",
+    "foundedYear": 2015,
+    "stage": "Series F / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://www.moglix.com/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/moglix/",
+    "productInfo": "Moglix Marketplace, Credlix Supply Chain Finance, Enterprise Procurement SaaS",
+    "technologyFocus": "Java, Node.js, Angular, React, AWS, enterprise catalog search",
+    "sourceUrls": [
+      { "label": "Moglix About", "url": "https://www.moglix.com/about-us" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "PharmEasy",
+    "website": "https://pharmeasy.in",
+    "description": "Digital healthcare platform connecting patients with pharmacies, diagnostic labs, and teleconsultation services across India.",
+    "industry": "Healthtech",
+    "headquarters": "Mumbai",
+    "foundedYear": 2015,
+    "stage": "Late Stage",
+    "companySize": "1000-5000",
+    "careersPage": "https://pharmeasy.in/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/pharmeasy/",
+    "productInfo": "PharmEasy Medicines, Diagnostics, Thyrocare Integration",
+    "technologyFocus": "Go, Java, Node.js, React, React Native, AWS, PostgreSQL, cold-chain logistics",
+    "sourceUrls": [
+      { "label": "PharmEasy About", "url": "https://pharmeasy.in/about-us" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Pristyn Care",
+    "website": "https://www.pristyncare.com",
+    "description": "Full-stack healthcare provider specializing in minimally invasive elective surgeries and secondary care coordination.",
+    "industry": "Healthtech",
+    "headquarters": "Gurugram",
+    "foundedYear": 2018,
+    "stage": "Series E / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://www.pristyncare.com/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/pristyncare/",
+    "productInfo": "Pristyn Care Surgical Clinics, Patient Care CRM",
+    "technologyFocus": "Node.js, Python, React, AWS, hospital scheduling and patient workflow systems",
+    "sourceUrls": [
+      { "label": "Pristyn Care Official", "url": "https://www.pristyncare.com/about-us/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Tata 1mg",
+    "website": "https://www.1mg.com",
+    "description": "Consumer health platform offering online pharmacy, verified medicine information, diagnostic lab tests, and doctor consultations.",
+    "industry": "Healthtech",
+    "headquarters": "Gurugram",
+    "foundedYear": 2015,
+    "stage": "Acquired (Tata Digital)",
+    "companySize": "1000-5000",
+    "careersPage": "https://www.1mg.com/jobs",
+    "linkedinUrl": "https://www.linkedin.com/company/1mg/",
+    "productInfo": "1mg Pharmacy, 1mg Labs, Health Records, Care Plans",
+    "technologyFocus": "Python, Django, Go, React, Android, PostgreSQL, Elasticsearch, health data pipelines",
+    "sourceUrls": [
+      { "label": "Tata 1mg About", "url": "https://www.1mg.com/aboutUs" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "PhysicsWallah",
+    "website": "https://www.pw.live",
+    "description": "Omnichannel edtech platform providing affordable test preparation, upskilling, and hybrid learning centers across India.",
+    "industry": "Edtech",
+    "headquarters": "Noida",
+    "foundedYear": 2020,
+    "stage": "Series B / Unicorn",
+    "companySize": "5000+",
+    "careersPage": "https://www.pw.live/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/physicswallah/",
+    "productInfo": "PW App, PW Vidyapeeth, PW Skills, Khazana",
+    "technologyFocus": "Node.js, Python, React, Flutter, AWS, live video streaming at massive concurrency",
+    "sourceUrls": [
+      { "label": "PhysicsWallah About", "url": "https://www.pw.live/about-us" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "upGrad",
+    "website": "https://www.upgrad.com",
+    "description": "Higher-education and workforce upskilling platform partnering with universities for online degrees, bootcamps, and enterprise learning.",
+    "industry": "Edtech",
+    "headquarters": "Mumbai",
+    "foundedYear": 2015,
+    "stage": "Late Stage / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://www.upgrad.com/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/ueducation/",
+    "productInfo": "upGrad Degrees, Executive Programs, upGrad Enterprise",
+    "technologyFocus": "Java, Node.js, React, Python, AWS, LMS architecture, learner analytics",
+    "sourceUrls": [
+      { "label": "upGrad About", "url": "https://www.upgrad.com/about/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Ather Energy",
+    "website": "https://www.atherenergy.com",
+    "description": "Electric two-wheeler manufacturer building connected smart scooters, proprietary battery packs, and the Ather Grid fast-charging network.",
+    "industry": "Climate technology",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2013,
+    "stage": "Late Stage / Unicorn",
+    "companySize": "1000-5000",
+    "careersPage": "https://www.atherenergy.com/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/ather-energy/",
+    "productInfo": "Ather 450X, Ather Rizta, Ather Grid, AtherStack OS",
+    "technologyFocus": "Embedded C/C++, Linux, Python, React, IoT telemetry, battery management systems (BMS)",
+    "sourceUrls": [
+      { "label": "Ather Energy Official", "url": "https://www.atherenergy.com/about-us" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "BluSmart",
+    "website": "https://blu-smart.com",
+    "description": "All-electric ride-hailing service and EV charging superhub operator focused on zero-emission urban mobility.",
+    "industry": "Climate technology",
+    "headquarters": "Gurugram",
+    "foundedYear": 2019,
+    "stage": "Series B",
+    "companySize": "500-1000",
+    "careersPage": "https://blu-smart.com/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/blusmart/",
+    "productInfo": "BluSmart EV Ride-Hailing, BluSmart Charge",
+    "technologyFocus": "Python, Go, React Native, AWS, fleet charge scheduling, geospatial dispatch",
+    "sourceUrls": [
+      { "label": "BluSmart Official", "url": "https://blu-smart.com/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Log9 Materials",
+    "website": "https://www.log9materials.com",
+    "description": "Deep-tech battery and energy storage company developing fast-charging tropicalized LTO and LFP batteries for commercial EVs.",
+    "industry": "Climate technology",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2015,
+    "stage": "Series B",
+    "companySize": "201-500",
+    "careersPage": "https://www.log9materials.com/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/log-9-materials/",
+    "productInfo": "RapidX Batteries, Log9 Cell Manufacturing, Battery Analytics",
+    "technologyFocus": "Electrochemistry, BMS firmware, Python, IoT telemetry, cell characterization",
+    "sourceUrls": [
+      { "label": "Log9 Official", "url": "https://www.log9materials.com/about-us/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Sprinto",
+    "website": "https://sprinto.com",
+    "description": "Automated security compliance platform helping cloud-first companies achieve SOC 2, ISO 27001, GDPR, and HIPAA readiness.",
+    "industry": "SaaS",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2020,
+    "stage": "Series B",
+    "companySize": "201-500",
+    "careersPage": "https://sprinto.com/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/sprinto/",
+    "productInfo": "Sprinto Compliance Automation, Continuous Security Monitoring",
+    "technologyFocus": "TypeScript, Node.js, React, GraphQL, PostgreSQL, AWS, cloud posture API integrations",
+    "sourceUrls": [
+      { "label": "Sprinto About", "url": "https://sprinto.com/about-us/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Kissflow",
+    "website": "https://kissflow.com",
+    "description": "Low-code/no-code enterprise work platform enabling teams to build internal apps, automated workflows, and process boards.",
+    "industry": "SaaS",
+    "headquarters": "Chennai",
+    "foundedYear": 2012,
+    "stage": "Growth / Private",
+    "companySize": "201-500",
+    "careersPage": "https://kissflow.com/careers/",
+    "linkedinUrl": "https://www.linkedin.com/company/kissflow/",
+    "productInfo": "Kissflow Low-Code Platform, Process Automation, App Builder",
+    "technologyFocus": "React, TypeScript, Python, Java, Google Cloud, workflow state machines",
+    "sourceUrls": [
+      { "label": "Kissflow About", "url": "https://kissflow.com/company/" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "name": "Amagi",
+    "website": "https://www.amagi.com",
+    "description": "Cloud-native SaaS technology platform for broadcast TV and Free Ad-Supported Streaming TV (FAST) channels worldwide.",
+    "industry": "Enterprise software",
+    "headquarters": "Bengaluru",
+    "foundedYear": 2008,
+    "stage": "Late Stage / Unicorn",
+    "companySize": "500-1000",
+    "careersPage": "https://www.amagi.com/careers",
+    "linkedinUrl": "https://www.linkedin.com/company/amagi/",
+    "productInfo": "Amagi CLOUDPORT, Amagi THUNDERSTORM, Amagi PLANNER",
+    "technologyFocus": "C++, Go, Python, React, AWS, HLS/DASH video transcoding, dynamic ad insertion",
+    "sourceUrls": [
+      { "label": "Amagi About", "url": "https://www.amagi.com/about" }
+    ],
+    "verificationStatus": "Verified",
+    "lastVerifiedAt": "2026-12-05T00:00:00Z"
+  }
+]
