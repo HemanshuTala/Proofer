@@ -66,18 +66,6 @@ Razorpay, Postman, BrowserStack, Freshworks, Zoho, Juspay, Sarvam AI, Meesho, CR
 
 **Result:** In the current 50-founder dataset, **0 founder emails are publicly listed**. All are stored with `status: "Unknown"` and `email: null`. This is accurate for most Indian startup founders at this stage — they do not publicly list individual contact emails.
 
-**Estimated cost per 1,000 founders (manual research):**
-
-| Activity | Hours/founder | Hourly rate | Per-founder cost |
-|---|---|---|---|
-| Public source research | 0.25 hrs | $15–$25 | $3.75–$6.25 |
-| Email discovery attempt | 0.10 hrs | $15–$25 | $1.50–$2.50 |
-| Data entry and QA | 0.15 hrs | $15–$25 | $2.25–$3.75 |
-| **Total per founder** | **0.50 hrs** | | **~$7.50–$12.50** |
-| **Per 1,000 founders** | | | **~$7,500–$12,500** |
-
-If using a paid email discovery API (e.g., Hunter.io at $49/month for 500 searches), the email-discovery component drops to ~$0.10/founder, reducing total cost to approximately $4,000–$7,500 per 1,000 founders.
-
 **Important caveat:** A valid domain/MX record does not confirm that an individual mailbox exists. FounderReach does not label pattern-inferred addresses as verified.
 
 ---
@@ -192,35 +180,7 @@ The `generatePersonalizedEmail` function in `emailGenerator.ts` tries Ollama fir
 
 ---
 
-## 7. Costs
-
-**Development (this assignment):**
-- 100% AI-assisted with Claude; estimated 20–30 hours of human review and direction.
-- If outsourced at $60/hr: ~$1,200–$1,800.
-
-**Hosting (self-hosted MVP):**
-| Resource | Option | Monthly cost |
-|---|---|---|
-| Backend (Node.js) | Railway starter | $5–$10 |
-| Frontend (static) | Vercel free tier | $0 |
-| Database (SQLite → Postgres) | Railway Postgres | $5 |
-| **Total MVP** | | **~$10–$15/month** |
-
-**AI email generation:**
-- Ollama (local): $0 (self-hosted).
-- OpenAI GPT-4o-mini fallback: ~$0.001/email × 1,000 emails = $1/month.
-
-**Email research (data building):**
-- Current 50 founders: ~37.5 hours × $15/hr = **~$562 manual research cost**.
-- Scale to 1,000 founders: **~$7,500–$12,500** (see Section 3).
-
-**Email verification at scale:**
-- Domain/MX check only (free, via DNS): $0.
-- SMTP EHLO check: $5–$15/1,000 at providers like NeverBounce or ZeroBounce.
-
----
-
-## 8. Limitations and trade-offs
+## 7. Limitations and trade-offs
 
 **What works:**
 - Full end-to-end flow: resume upload → extraction → profile → rankings → drafts → test send → pipeline.
@@ -250,7 +210,7 @@ The `generatePersonalizedEmail` function in `emailGenerator.ts` tries Ollama fir
 
 ---
 
-## 9. Beyond the product (brownie points)
+## 8. Beyond the product (brownie points)
 
 **Founder intelligence extensions:**
 The startup and founder database could be extended with hiring signal data — open roles from careers pages, recent funding announcements, and product launches — to surface founders who are actively building and likely to respond to outreach. This would shift FounderReach from a static directory toward a live opportunity radar.
